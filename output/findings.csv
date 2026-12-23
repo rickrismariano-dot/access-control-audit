@@ -1,0 +1,16 @@
+severity,rule,when,site,door,badge_id,name,detail
+High,Door forced open,2026-10-24 03:02:00,Pasig Warehouse,Stock Cage,,,No valid badge in the 30 s before; High-value stock
+High,Door forced open,2026-12-11 12:15:00,Makati HQ,Fire Exit 5F,,,No valid badge in the 30 s before; Stairwell
+High,Impossible travel,2026-12-09 08:52:00,Makati HQ,Main Lobby,B10024,Cha Hidalgo,Used at Pasig Warehouse 9 min earlier; travel needs 45 min. Possible shared or cloned badge
+High,Terminated badge used,2026-11-13 19:42:00,Pasig Warehouse,Dock Gate,B10033,Migs Briones,Access Granted 15 days after end date 2026-10-29
+High,Terminated badge used,2026-11-19 19:42:00,Pasig Warehouse,Dock Gate,B10020,Toni Domingo,Access Granted 8 days after end date 2026-11-11
+High,Unknown badge,2026-12-01 10:00:00,Makati HQ,Main Lobby,B99999,Unknown badge,Access Granted for a badge that is not in the cardholder list
+Medium,After-hours entry to restricted zone,2026-11-29 02:10:00,Pasig Warehouse,Stock Cage,B10031,Dex Gomez,High-value stock; cardholder has no after-hours approval
+Medium,After-hours entry to restricted zone,2026-12-06 23:31:00,Makati HQ,Server Room,B10005,Rica Hidalgo,IT server room; cardholder has no after-hours approval
+Medium,Repeated denials,2026-11-18 22:14:00,Makati HQ,Server Room,B10067,Hazel Lopez,5 denials in 4 min
+Medium,Terminated badge used,2026-12-03 21:05:00,Makati HQ,Main Lobby,B10047,Gab Lopez,Access Denied 31 days after end date 2026-11-02
+Low,Door held open often,,Pasig Warehouse,Dock Gate,,,30 held-open alarms; check closer or tailgating
+Low,Door held open often,,Makati HQ,Fire Exit 5F,,,8 held-open alarms; check closer or tailgating
+Low,Dormant badge,,,,B10009,Cha Ignacio,Last used 2026-09-28
+Low,Dormant badge,,,,B10052,Benj Cabrera,Last used 2026-09-29
+Low,Dormant badge,,,,B10078,Hazel Hidalgo,Last used 2026-09-29
