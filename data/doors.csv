@@ -1,0 +1,10 @@
+site,door,zone,restricted
+Makati HQ,Main Lobby,Lobby,no
+Makati HQ,Office 5F,Office,no
+Makati HQ,Server Room,IT server room,yes
+Makati HQ,Finance Vault,Cash room,yes
+Makati HQ,Fire Exit 5F,Stairwell,no
+Pasig Warehouse,Dock Gate,Loading dock,no
+Pasig Warehouse,Stock Cage,High-value stock,yes
+Laguna Plant,Plant Entry,Production,no
+Laguna Plant,Control Room,Control room,yes
